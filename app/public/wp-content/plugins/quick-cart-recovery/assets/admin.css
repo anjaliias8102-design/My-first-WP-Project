@@ -1,0 +1,55 @@
+:root {
+    --qcr-primary: #25D366;
+    --qcr-dark: #0f172a;
+    --qcr-gray: #f1f5f9;
+    --qcr-text: #334155;
+    --qcr-border: #e2e8f0;
+}
+.qcr-wrap { font-family: 'Inter', system-ui, sans-serif; max-width: 1100px; margin: 20px auto; color: var(--qcr-text); }
+.qcr-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 25px; background: #fff; padding: 15px 25px; border-radius: 12px; box-shadow: 0 1px 3px rgba(0,0,0,0.05); }
+.qcr-brand { display: flex; align-items: center; gap: 10px; }
+.qcr-brand h1 { margin: 0; font-size: 20px; font-weight: 700; color: var(--qcr-dark); }
+.qcr-logo-icon { font-size: 28px; width: 28px; height: 28px; color: var(--qcr-primary); }
+.qcr-nav { display: flex; gap: 5px; }
+.qcr-nav a { text-decoration: none; color: #64748b; padding: 8px 16px; border-radius: 8px; font-weight: 500; font-size: 14px; transition: all 0.2s; display: flex; align-items: center; gap: 6px; }
+.qcr-nav a:hover { background: var(--qcr-gray); color: var(--qcr-dark); }
+.qcr-nav a.active { background: #dcfce7; color: #166534; font-weight: 600; }
+.qcr-container { display: grid; grid-template-columns: 2.5fr 1fr; gap: 25px; }
+@media(max-width: 900px) { .qcr-container { grid-template-columns: 1fr; } }
+.qcr-stats-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 20px; }
+.qcr-stat-box { background: #fff; padding: 20px; border-radius: 12px; border: 1px solid var(--qcr-border); }
+.qcr-stat-label { font-size: 13px; text-transform: uppercase; color: #64748b; font-weight: 600; letter-spacing: 0.5px; }
+.qcr-stat-value { font-size: 28px; font-weight: 700; color: var(--qcr-dark); margin: 5px 0 0 0; }
+.qcr-card { background: #fff; border: 1px solid var(--qcr-border); border-radius: 12px; overflow: hidden; margin-bottom: 20px; box-shadow: 0 1px 2px rgba(0,0,0,0.04); }
+.qcr-card-header { padding: 15px 20px; border-bottom: 1px solid var(--qcr-border); background: #f8fafc; }
+.qcr-card-header h2 { margin: 0; font-size: 16px; font-weight: 600; color: var(--qcr-dark); }
+.qcr-card-body { padding: 20px; }
+.qcr-table-wrap { overflow-x: auto; }
+.qcr-table { width: 100%; border-collapse: collapse; text-align: left; }
+.qcr-table th { padding: 12px 20px; background: #f8fafc; font-size: 12px; font-weight: 600; text-transform: uppercase; color: #64748b; border-bottom: 1px solid var(--qcr-border); }
+.qcr-table td { padding: 14px 20px; border-bottom: 1px solid var(--qcr-gray); vertical-align: middle; font-size: 14px; }
+.qcr-sub-text { font-size: 12px; color: #94a3b8; }
+.qcr-pill { background: #f1f5f9; padding: 3px 10px; border-radius: 20px; font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px; color: #475569; }
+.qcr-btn-action { display: inline-flex; align-items: center; gap: 4px; background: var(--qcr-primary); color: #fff; padding: 6px 14px; border-radius: 6px; text-decoration: none; font-size: 13px; font-weight: 600; }
+.qcr-btn-action:hover { background: #16a34a; color: #fff; }
+.qcr-no-data { text-align: center; padding: 30px; color: #94a3b8; }
+.qcr-form-group textarea { width: 100%; padding: 12px; border: 1px solid var(--qcr-border); border-radius: 8px; margin-top: 8px; font-family: inherit; }
+.qcr-form-group textarea:focus { border-color: var(--qcr-primary); box-shadow: 0 0 0 2px rgba(37,211,102, 0.1); outline: none; }
+.qcr-btn-save { background: var(--qcr-dark) !important; color: #fff !important; border: none !important; padding: 10px 20px !important; border-radius: 8px !important; margin-top: 10px !important; }
+.qcr-donate-card { text-align: center; padding: 25px; border-top: 4px solid #F59E0B; }
+.qcr-coffee-icon { font-size: 32px; margin-bottom: 10px; display: block; }
+.qcr-donate-card h3 { margin: 0 0 8px 0; font-size: 16px; }
+.qcr-donate-card p { font-size: 13px; color: #64748b; margin-bottom: 15px; }
+.qcr-btn-donate { display: block; background: #FFDD00; color: #000; text-decoration: none; padding: 10px; border-radius: 50px; font-weight: 700; font-size: 14px; box-shadow: 0 2px 5px rgba(245, 158, 11, 0.2); transition: transform 0.2s; }
+.qcr-btn-donate:hover { transform: translateY(-2px); box-shadow: 0 4px 8px rgba(245, 158, 11, 0.3); }
+.qcr-pro-header { display: flex; justify-content: space-between; align-items: center; padding: 20px; border-bottom: 1px solid var(--qcr-border); gap: 10px; }
+.qcr-pro-title { display: flex; align-items: center; text-align: left; }
+.qcr-pro-header h3 { margin: 0; font-size: 14px; line-height: 1.3; color: var(--qcr-dark); }
+.qcr-btn-buy { background: #2563eb; color: #fff; text-decoration: none; font-size: 11px; padding: 8px 15px; border-radius: 20px; font-weight: 700; text-transform: uppercase; white-space: nowrap; text-align: center; line-height: 1.2; transition: background 0.2s; }
+.qcr-btn-buy:hover { background: #1d4ed8; color: #fff; }
+.qcr-feature-list { list-style: none; margin: 0; padding: 0; }
+.qcr-feature-list li { padding: 15px 20px; border-bottom: 1px solid var(--qcr-gray); display: flex; gap: 12px; align-items: flex-start; opacity: 0.7; }
+.qcr-feature-list li.locked .dashicons { color: #94a3b8; margin-top: 3px; font-size: 18px; }
+.qcr-feature-list li strong { display: block; font-size: 13px; color: var(--qcr-dark); margin-bottom: 2px; }
+.qcr-feature-list li small { font-size: 11px; color: #64748b; line-height: 1.4; }
+.qcr-pro-footer { padding: 15px; text-align: center; font-size: 12px; color: #94a3b8; background: #f8fafc; font-style: italic; }
