@@ -8,7 +8,9 @@ Template: salient
 Version: 1.0
 */
 
-
+.case {
+    color:red;
+}
 
 
 
